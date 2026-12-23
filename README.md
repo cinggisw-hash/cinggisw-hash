@@ -2,8 +2,9 @@
 
 **AI engineer who ships, explains, and sits next to the customer.**
 
+- 🥈 **Kaggle Silver Medal — Top 30 (global top 2%)** · *Deep Past Challenge*, low-resource Akkadian→English machine translation: data augmentation, lexicon alignment, pretrained-model fine-tuning (BLEU / chrF++), full train-infer-submit pipeline in PyTorch + HuggingFace Transformers
 - 🧠 **Research background** — first-/second-author academic publications; ML/AI research projects (CIKM, CCF-B direction). I read the appendix before trusting the benchmark.
-- ⚡ **Applied AI stack** — RAG · tool-calling agents · evals · Python · LLM APIs (OpenAI / Anthropic / DeepSeek) · GPU-fluent (CUDA / NPU benchmarking)
+- ⚡ **Applied AI stack** — RAG · tool-calling agents · evals · Python · PyTorch / HuggingFace · LLM APIs (OpenAI / Anthropic / DeepSeek) · GPU-fluent (CUDA / NPU benchmarking)
 - 🌏 **Client-facing engineering** — overseas B2B experience in renewable energy across EU/APAC: whiteboard the architecture in the morning, lead the customer call in the afternoon.
 
 ## 🔭 Featured project
@@ -19,7 +20,7 @@ Zero-dependency char-bigram TF-IDF retrieval over 28 classics + a steelman-first
 
 ## 🛠 Stack
 
-`Python` `LLM APIs` `RAG` `Agents / tool calling` `Evals` `LangChain / LlamaIndex` `CUDA / NPU` `Docker` `SQL`
+`Python` `PyTorch` `HuggingFace Transformers` `LLM APIs` `RAG` `Agents / tool calling` `Evals` `LangChain / LlamaIndex` `CUDA / NPU` `Docker` `SQL`
 
 ## 📫 Reach me
 
