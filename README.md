@@ -2,7 +2,7 @@
 
 **AI engineer who ships, explains, and sits next to the customer.**
 
-- 🥈 **Kaggle Silver Medal — Top 30 (global top 2%)** · *Deep Past Challenge*, low-resource Akkadian→English machine translation: data augmentation, lexicon alignment, pretrained-model fine-tuning (BLEU / chrF++), full train-infer-submit pipeline in PyTorch + HuggingFace Transformers
+- 🥈 **Kaggle Silver Medal — 41st of 2,674 teams (top 1.5%)** · *Deep Past Challenge: Translate Akkadian to English* (awarded Mar 2026): low-resource Akkadian→English MT — data augmentation, lexicon alignment, pretrained-model fine-tuning (BLEU / chrF++), full train-infer-submit pipeline in PyTorch + HuggingFace Transformers · [📜 certificate](kaggle-deep-past-silver.png)
 - 🧠 **Research background** — first-/second-author academic publications; ML/AI research projects (CIKM, CCF-B direction). I read the appendix before trusting the benchmark.
 - ⚡ **Applied AI stack** — RAG · tool-calling agents · evals · Python · PyTorch / HuggingFace · LLM APIs (OpenAI / Anthropic / DeepSeek) · GPU-fluent (CUDA / NPU benchmarking)
 - 🌏 **Client-facing engineering** — overseas B2B experience in renewable energy across EU/APAC: whiteboard the architecture in the morning, lead the customer call in the afternoon.
